@@ -1,5 +1,13 @@
 [
   {
+    "at": "2026-11-28T23:06:30Z",
+    "region_id": 10,
+    "slug": "zhytomyr",
+    "from": "outage_schedules",
+    "to": "normal",
+    "since": "2026-11-28T23:05:24Z"
+  },
+  {
     "at": "2026-11-28T22:20:59Z",
     "region_id": 26,
     "slug": "chernivtsi",
@@ -1587,14 +1595,6 @@
     "at": "2026-11-23T16:37:52Z",
     "region_id": 27,
     "slug": "lviv",
-    "from": "outage_schedules",
-    "to": "shortage",
-    "since": "2026-11-23T16:34:08Z"
-  },
-  {
-    "at": "2026-11-23T16:37:52Z",
-    "region_id": 11,
-    "slug": "zakarpattia",
     "from": "outage_schedules",
     "to": "shortage",
     "since": "2026-11-23T16:34:08Z"

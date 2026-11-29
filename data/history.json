@@ -1,5 +1,21 @@
 [
   {
+    "at": "2026-11-29T21:39:43Z",
+    "region_id": 23,
+    "slug": "kherson",
+    "from": "outage_schedules",
+    "to": "normal",
+    "since": "2026-11-29T21:38:59Z"
+  },
+  {
+    "at": "2026-11-29T21:39:43Z",
+    "region_id": 21,
+    "slug": "ternopil",
+    "from": "outage_schedules",
+    "to": "normal",
+    "since": "2026-11-29T21:38:24Z"
+  },
+  {
     "at": "2026-11-29T18:51:42Z",
     "region_id": 27,
     "slug": "lviv",
@@ -1579,22 +1595,6 @@
     "at": "2026-11-24T09:50:01Z",
     "region_id": 27,
     "slug": "lviv",
-    "from": "outage_schedules",
-    "to": "shortage",
-    "since": "2026-11-24T09:49:29Z"
-  },
-  {
-    "at": "2026-11-24T09:50:01Z",
-    "region_id": 11,
-    "slug": "zakarpattia",
-    "from": "outage_schedules",
-    "to": "shortage",
-    "since": "2026-11-24T09:49:29Z"
-  },
-  {
-    "at": "2026-11-24T09:50:01Z",
-    "region_id": 8,
-    "slug": "volyn",
     "from": "outage_schedules",
     "to": "shortage",
     "since": "2026-11-24T09:49:29Z"

@@ -1,5 +1,45 @@
 [
   {
+    "at": "2026-11-29T18:51:42Z",
+    "region_id": 27,
+    "slug": "lviv",
+    "from": "outage_schedules",
+    "to": "normal",
+    "since": "2026-11-29T18:50:28Z"
+  },
+  {
+    "at": "2026-11-29T18:51:42Z",
+    "region_id": 26,
+    "slug": "chernivtsi",
+    "from": "outage_schedules",
+    "to": "normal",
+    "since": "2026-11-29T18:50:28Z"
+  },
+  {
+    "at": "2026-11-29T18:51:42Z",
+    "region_id": 13,
+    "slug": "ivano-frankivsk",
+    "from": "outage_schedules",
+    "to": "normal",
+    "since": "2026-11-29T18:50:28Z"
+  },
+  {
+    "at": "2026-11-29T18:51:42Z",
+    "region_id": 11,
+    "slug": "zakarpattia",
+    "from": "outage_schedules",
+    "to": "normal",
+    "since": "2026-11-29T18:50:28Z"
+  },
+  {
+    "at": "2026-11-29T18:51:42Z",
+    "region_id": 5,
+    "slug": "rivne",
+    "from": "outage_schedules",
+    "to": "normal",
+    "since": "2026-11-29T18:50:28Z"
+  },
+  {
     "at": "2026-11-29T07:26:29Z",
     "region_id": 27,
     "slug": "lviv",
@@ -1558,45 +1598,5 @@
     "from": "outage_schedules",
     "to": "shortage",
     "since": "2026-11-24T09:49:29Z"
-  },
-  {
-    "at": "2026-11-24T09:50:01Z",
-    "region_id": 5,
-    "slug": "rivne",
-    "from": "outage_schedules",
-    "to": "shortage",
-    "since": "2026-11-24T09:49:29Z"
-  },
-  {
-    "at": "2026-11-24T08:17:56Z",
-    "region_id": 22,
-    "slug": "kharkiv",
-    "from": "outage_schedules",
-    "to": "emergency_outages",
-    "since": "2026-11-24T08:17:18Z"
-  },
-  {
-    "at": "2026-11-24T05:48:13Z",
-    "region_id": 27,
-    "slug": "lviv",
-    "from": "shortage",
-    "to": "outage_schedules",
-    "since": "2026-11-24T05:47:50Z"
-  },
-  {
-    "at": "2026-11-24T05:48:13Z",
-    "region_id": 11,
-    "slug": "zakarpattia",
-    "from": "shortage",
-    "to": "outage_schedules",
-    "since": "2026-11-24T05:47:50Z"
-  },
-  {
-    "at": "2026-11-24T05:48:13Z",
-    "region_id": 8,
-    "slug": "volyn",
-    "from": "shortage",
-    "to": "outage_schedules",
-    "since": "2026-11-24T05:47:50Z"
   }
 ]

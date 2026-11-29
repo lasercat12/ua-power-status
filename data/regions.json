@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T21:39:43Z",
-  "changed_at": "2026-11-29T21:39:43Z",
+  "generated_at": "2026-11-29T22:04:01Z",
+  "changed_at": "2026-11-29T22:04:01Z",
   "source": "НЕК «Укренерго» — неофіційно, без гарантій",
   "statuses": {
     "normal": {
@@ -46,17 +46,14 @@
       "slug": "khmelnytskyi",
       "name_uk": "Хмельницька область",
       "name_en": "Khmelnytskyi Oblast",
-      "status": "outage_schedules",
-      "status_code": 9,
-      "emoji": "🔴",
-      "color": "#c82400",
-      "title_uk": "Застосовані графіки погодинних відключень",
-      "title_en": "Hourly outage schedules are in effect",
-      "since": "2026-11-29T03:49:03Z",
-      "period": {
-        "start": "2026-11-29T04:00:00Z",
-        "end": "2026-11-29T21:59:00Z"
-      },
+      "status": "normal",
+      "status_code": 3,
+      "emoji": "🟢",
+      "color": "#55a349",
+      "title_uk": "Електроенергії достатньо",
+      "title_en": "Sufficient electricity is available",
+      "since": "2026-11-29T22:03:22Z",
+      "period": null,
       "next_change": null
     },
     {
@@ -64,17 +61,14 @@
       "slug": "vinnytsia",
       "name_uk": "Вінницька область",
       "name_en": "Vinnytsia Oblast",
-      "status": "outage_schedules",
-      "status_code": 9,
-      "emoji": "🔴",
-      "color": "#c82400",
-      "title_uk": "Застосовані графіки погодинних відключень",
-      "title_en": "Hourly outage schedules are in effect",
-      "since": "2026-11-29T03:49:03Z",
-      "period": {
-        "start": "2026-11-29T04:00:00Z",
-        "end": "2026-11-29T21:59:00Z"
-      },
+      "status": "normal",
+      "status_code": 3,
+      "emoji": "🟢",
+      "color": "#55a349",
+      "title_uk": "Електроенергії достатньо",
+      "title_en": "Sufficient electricity is available",
+      "since": "2026-11-29T22:03:22Z",
+      "period": null,
       "next_change": null
     },
     {
@@ -97,17 +91,14 @@
       "slug": "volyn",
       "name_uk": "Волинська область",
       "name_en": "Volyn Oblast",
-      "status": "outage_schedules",
-      "status_code": 9,
-      "emoji": "🔴",
-      "color": "#c82400",
-      "title_uk": "Застосовані графіки погодинних відключень",
-      "title_en": "Hourly outage schedules are in effect",
-      "since": "2026-11-29T07:25:16Z",
-      "period": {
-        "start": "2026-11-29T06:30:00Z",
-        "end": "2026-11-29T19:00:00Z"
-      },
+      "status": "normal",
+      "status_code": 3,
+      "emoji": "🟢",
+      "color": "#55a349",
+      "title_uk": "Електроенергії достатньо",
+      "title_en": "Sufficient electricity is available",
+      "since": "2026-11-29T22:03:22Z",
+      "period": null,
       "next_change": null
     },
     {
@@ -133,17 +124,14 @@
       "slug": "zhytomyr",
       "name_uk": "Житомирська область",
       "name_en": "Zhytomyr Oblast",
-      "status": "outage_schedules",
-      "status_code": 9,
-      "emoji": "🔴",
-      "color": "#c82400",
-      "title_uk": "Застосовані графіки погодинних відключень",
-      "title_en": "Hourly outage schedules are in effect",
-      "since": "2026-11-29T03:49:03Z",
-      "period": {
-        "start": "2026-11-29T04:00:00Z",
-        "end": "2026-11-29T21:59:00Z"
-      },
+      "status": "normal",
+      "status_code": 3,
+      "emoji": "🟢",
+      "color": "#55a349",
+      "title_uk": "Електроенергії достатньо",
+      "title_en": "Sufficient electricity is available",
+      "since": "2026-11-29T22:03:22Z",
+      "period": null,
       "next_change": null
     },
     {
@@ -250,17 +238,14 @@
       "slug": "mykolaiv",
       "name_uk": "Миколаївська область",
       "name_en": "Mykolaiv Oblast",
-      "status": "outage_schedules",
-      "status_code": 9,
-      "emoji": "🔴",
-      "color": "#c82400",
-      "title_uk": "Застосовані графіки погодинних відключень",
-      "title_en": "Hourly outage schedules are in effect",
-      "since": "2026-11-29T03:49:03Z",
-      "period": {
-        "start": "2026-11-29T04:00:00Z",
-        "end": "2026-11-29T21:59:00Z"
-      },
+      "status": "normal",
+      "status_code": 3,
+      "emoji": "🟢",
+      "color": "#55a349",
+      "title_uk": "Електроенергії достатньо",
+      "title_en": "Sufficient electricity is available",
+      "since": "2026-11-29T22:03:22Z",
+      "period": null,
       "next_change": null
     },
     {
@@ -268,17 +253,14 @@
       "slug": "odesa",
       "name_uk": "Одеська область",
       "name_en": "Odesa Oblast",
-      "status": "outage_schedules",
-      "status_code": 9,
-      "emoji": "🔴",
-      "color": "#c82400",
-      "title_uk": "Застосовані графіки погодинних відключень",
-      "title_en": "Hourly outage schedules are in effect",
-      "since": "2026-11-29T03:49:03Z",
-      "period": {
-        "start": "2026-11-29T04:00:00Z",
-        "end": "2026-11-29T21:59:00Z"
-      },
+      "status": "normal",
+      "status_code": 3,
+      "emoji": "🟢",
+      "color": "#55a349",
+      "title_uk": "Електроенергії достатньо",
+      "title_en": "Sufficient electricity is available",
+      "since": "2026-11-29T22:03:22Z",
+      "period": null,
       "next_change": null
     },
     {
@@ -370,17 +352,14 @@
       "slug": "cherkasy",
       "name_uk": "Черкаська область",
       "name_en": "Cherkasy Oblast",
-      "status": "outage_schedules",
-      "status_code": 9,
-      "emoji": "🔴",
-      "color": "#c82400",
-      "title_uk": "Застосовані графіки погодинних відключень",
-      "title_en": "Hourly outage schedules are in effect",
-      "since": "2026-11-29T03:49:03Z",
-      "period": {
-        "start": "2026-11-29T04:00:00Z",
-        "end": "2026-11-29T21:59:00Z"
-      },
+      "status": "normal",
+      "status_code": 3,
+      "emoji": "🟢",
+      "color": "#55a349",
+      "title_uk": "Електроенергії достатньо",
+      "title_en": "Sufficient electricity is available",
+      "since": "2026-11-29T22:03:22Z",
+      "period": null,
       "next_change": null
     },
     {
@@ -388,17 +367,14 @@
       "slug": "chernihiv",
       "name_uk": "Чернігівська область",
       "name_en": "Chernihiv Oblast",
-      "status": "outage_schedules",
-      "status_code": 9,
-      "emoji": "🔴",
-      "color": "#c82400",
-      "title_uk": "Застосовані графіки погодинних відключень",
-      "title_en": "Hourly outage schedules are in effect",
-      "since": "2026-11-29T03:49:03Z",
-      "period": {
-        "start": "2026-11-29T04:00:00Z",
-        "end": "2026-11-29T21:59:00Z"
-      },
+      "status": "normal",
+      "status_code": 3,
+      "emoji": "🟢",
+      "color": "#55a349",
+      "title_uk": "Електроенергії достатньо",
+      "title_en": "Sufficient electricity is available",
+      "since": "2026-11-29T22:03:22Z",
+      "period": null,
       "next_change": null
     },
     {

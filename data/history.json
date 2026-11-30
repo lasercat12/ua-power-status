@@ -1,5 +1,61 @@
 [
   {
+    "at": "2026-11-30T05:51:29Z",
+    "region_id": 27,
+    "slug": "lviv",
+    "from": "normal",
+    "to": "outage_schedules",
+    "since": "2026-11-30T05:51:11Z"
+  },
+  {
+    "at": "2026-11-30T05:51:29Z",
+    "region_id": 26,
+    "slug": "chernivtsi",
+    "from": "normal",
+    "to": "outage_schedules",
+    "since": "2026-11-30T05:51:11Z"
+  },
+  {
+    "at": "2026-11-30T05:51:29Z",
+    "region_id": 21,
+    "slug": "ternopil",
+    "from": "normal",
+    "to": "outage_schedules",
+    "since": "2026-11-30T05:51:11Z"
+  },
+  {
+    "at": "2026-11-30T05:51:29Z",
+    "region_id": 13,
+    "slug": "ivano-frankivsk",
+    "from": "normal",
+    "to": "outage_schedules",
+    "since": "2026-11-30T05:51:11Z"
+  },
+  {
+    "at": "2026-11-30T05:51:29Z",
+    "region_id": 11,
+    "slug": "zakarpattia",
+    "from": "normal",
+    "to": "outage_schedules",
+    "since": "2026-11-30T05:51:11Z"
+  },
+  {
+    "at": "2026-11-30T05:51:29Z",
+    "region_id": 8,
+    "slug": "volyn",
+    "from": "normal",
+    "to": "outage_schedules",
+    "since": "2026-11-30T05:51:11Z"
+  },
+  {
+    "at": "2026-11-30T05:51:29Z",
+    "region_id": 5,
+    "slug": "rivne",
+    "from": "normal",
+    "to": "outage_schedules",
+    "since": "2026-11-30T05:51:11Z"
+  },
+  {
     "at": "2026-11-30T03:51:05Z",
     "region_id": 31,
     "slug": "kyiv",
@@ -1542,61 +1598,5 @@
     "from": "shortage",
     "to": "outage_schedules",
     "since": "2026-11-25T05:42:12Z"
-  },
-  {
-    "at": "2026-11-25T05:42:35Z",
-    "region_id": 8,
-    "slug": "volyn",
-    "from": "normal",
-    "to": "outage_schedules",
-    "since": "2026-11-25T05:42:12Z"
-  },
-  {
-    "at": "2026-11-25T05:42:35Z",
-    "region_id": 5,
-    "slug": "rivne",
-    "from": "normal",
-    "to": "outage_schedules",
-    "since": "2026-11-25T05:42:12Z"
-  },
-  {
-    "at": "2026-11-25T05:42:35Z",
-    "region_id": 4,
-    "slug": "vinnytsia",
-    "from": "shortage",
-    "to": "outage_schedules",
-    "since": "2026-11-25T05:42:12Z"
-  },
-  {
-    "at": "2026-11-25T05:42:35Z",
-    "region_id": 3,
-    "slug": "khmelnytskyi",
-    "from": "shortage",
-    "to": "outage_schedules",
-    "since": "2026-11-25T05:42:12Z"
-  },
-  {
-    "at": "2026-11-25T05:40:35Z",
-    "region_id": 31,
-    "slug": "kyiv",
-    "from": "outage_schedules",
-    "to": "shortage",
-    "since": "2026-11-25T04:43:37Z"
-  },
-  {
-    "at": "2026-11-25T05:40:35Z",
-    "region_id": 26,
-    "slug": "chernivtsi",
-    "from": "outage_schedules",
-    "to": "shortage",
-    "since": "2026-11-25T04:43:37Z"
-  },
-  {
-    "at": "2026-11-25T05:40:35Z",
-    "region_id": 17,
-    "slug": "mykolaiv",
-    "from": "outage_schedules",
-    "to": "shortage",
-    "since": "2026-11-25T04:43:37Z"
   }
 ]
